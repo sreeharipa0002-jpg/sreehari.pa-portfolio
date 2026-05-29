@@ -1,0 +1,372 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SREEHARI P A</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --bg:#F5EFE6;
+    --card:#E7D8C9;
+    --text:#5F534B;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Montserrat',sans-serif;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+header h1{
+    font-size:4.5rem;
+    font-weight:300;
+    letter-spacing:12px;
+    margin-bottom:15px;
+}
+
+header p{
+    letter-spacing:4px;
+    font-size:0.9rem;
+}
+
+section{
+    margin-bottom:120px;
+}
+
+.section-title{
+    margin-bottom:45px;
+    font-size:1rem;
+    font-weight:500;
+    letter-spacing:5px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:rgba(231,216,201,0.65);
+    border-radius:28px;
+    overflow:hidden;
+    backdrop-filter:blur(10px);
+    transition:0.45s ease;
+    box-shadow:0 8px 25px rgba(0,0,0,0.06);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 18px 40px rgba(0,0,0,0.12);
+}
+
+.card a{
+    text-decoration:none;
+    color:var(--text);
+    display:block;
+}
+
+.thumbnail{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    transition:0.5s ease;
+}
+
+.card:hover .thumbnail{
+    transform:scale(1.05);
+}
+
+.card-content{
+    padding:24px;
+}
+
+.card-content h3{
+    font-size:1.05rem;
+    font-weight:500;
+}
+
+.reel-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.reel-card{
+    background:rgba(231,216,201,0.7);
+    border-radius:26px;
+    overflow:hidden;
+    transition:0.4s ease;
+    box-shadow:0 8px 25px rgba(0,0,0,0.05);
+}
+
+.reel-card:hover{
+    transform:translateY(-8px);
+}
+
+.reel-card a{
+    text-decoration:none;
+    color:var(--text);
+    display:block;
+}
+
+.reel-thumbnail{
+    width:100%;
+    height:340px;
+    object-fit:cover;
+    transition:0.4s ease;
+}
+
+.reel-card:hover .reel-thumbnail{
+    transform:scale(1.04);
+}
+
+.reel-content{
+    padding:18px;
+    text-align:center;
+}
+
+.contact{
+    background:rgba(231,216,201,0.75);
+    padding:55px;
+    border-radius:30px;
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+}
+
+.contact a{
+    text-decoration:none;
+    color:var(--text);
+}
+
+footer{
+    text-align:center;
+    padding:40px 0;
+    opacity:0.7;
+    font-size:0.85rem;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2.5rem;
+    letter-spacing:5px;
+}
+
+.thumbnail{
+    height:220px;
+}
+
+.reel-thumbnail{
+    height:300px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>SREEHARI P A</h1>
+    <p>VIDEO EDITING WORKS</p>
+</header>
+
+<div class="container">
+
+<section>
+
+<h2 class="section-title">FEATURED WORKS</h2>
+
+<div class="grid">
+
+<div class="card">
+<a href="https://youtu.be/MJLH2e-lKLc" target="_blank">
+<img class="thumbnail" src="https://img.youtube.com/vi/MJLH2e-lKLc/maxresdefault.jpg">
+<div class="card-content">
+<h3>PUFF 3rd Announcement</h3>
+</div>
+</a>
+</div>
+
+<div class="card">
+<a href="https://youtu.be/ABpG9rAxllI" target="_blank">
+<img class="thumbnail" src="https://img.youtube.com/vi/ABpG9rAxllI/maxresdefault.jpg">
+<div class="card-content">
+<h3>PUFF 3 Logo Reveal</h3>
+</div>
+</a>
+</div>
+
+<div class="card">
+<a href="https://youtu.be/pjgsZ9PZRLs" target="_blank">
+<img class="thumbnail" src="https://img.youtube.com/vi/pjgsZ9PZRLs/maxresdefault.jpg">
+<div class="card-content">
+<h3>Multicam Production</h3>
+</div>
+</a>
+</div>
+
+<div class="card">
+<a href="https://drive.google.com/file/d/1suuGhPacVMxlpL8rRC207sarxMNmkHJ1/view?usp=sharing" target="_blank">
+<img class="thumbnail" src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h3>Documentary</h3>
+</div>
+</a>
+</div>
+
+<div class="card">
+<a href="https://drive.google.com/file/d/16EXmbtnkM0SYgSVe1XWS0C_nTxJjTbKY/view?usp=sharing" target="_blank">
+<img class="thumbnail" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop">
+<div class="card-content">
+<h3>KADALAS ke PHOOL</h3>
+</div>
+</a>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">REEL EDITS</h2>
+
+<div class="reel-grid">
+
+<div class="reel-card">
+<a href="https://www.instagram.com/reel/DVlSUjdEwvV/" target="_blank">
+<img class="reel-thumbnail" src="https://picsum.photos/400/600?random=1">
+<div class="reel-content"><h3>Reel Edit 01</h3></div>
+</a>
+</div>
+
+<div class="reel-card">
+<a href="https://www.instagram.com/reel/DV07mW5k9ca/" target="_blank">
+<img class="reel-thumbnail" src="https://picsum.photos/400/600?random=2">
+<div class="reel-content"><h3>Reel Edit 02</h3></div>
+</a>
+</div>
+
+<div class="reel-card">
+<a href="https://www.instagram.com/reel/DWBKhMbDD3V/" target="_blank">
+<img class="reel-thumbnail" src="https://picsum.photos/400/600?random=3">
+<div class="reel-content"><h3>Reel Edit 03</h3></div>
+</a>
+</div>
+
+<div class="reel-card">
+<a href="https://www.instagram.com/reel/DWUUVXIk_xm/" target="_blank">
+<img class="reel-thumbnail" src="https://picsum.photos/400/600?random=4">
+<div class="reel-content"><h3>Reel Edit 04</h3></div>
+</a>
+</div>
+
+<div class="reel-card">
+<a href="https://www.instagram.com/reel/DWW3FP6E5za/" target="_blank">
+<img class="reel-thumbnail" src="https://picsum.photos/400/600?random=5">
+<div class="reel-content"><h3>Reel Edit 05</h3></div>
+</a>
+</div>
+
+<div class="reel-card">
+<a href="https://www.instagram.com/reel/DWbsamYExlr/" target="_blank">
+<img class="reel-thumbnail" src="https://picsum.photos/400/600?random=6">
+<div class="reel-content"><h3>Reel Edit 06</h3></div>
+</a>
+</div>
+
+<div class="reel-card">
+<a href="https://www.instagram.com/reel/DWY_mohkzxP/" target="_blank">
+<img class="reel-thumbnail" src="https://picsum.photos/400/600?random=7">
+<div class="reel-content"><h3>Reel Edit 07</h3></div>
+</a>
+</div>
+
+<div class="reel-card">
+<a href="https://www.instagram.com/reel/DGVZC8SspHB/" target="_blank">
+<img class="reel-thumbnail" src="https://picsum.photos/400/600?random=8">
+<div class="reel-content"><h3>Reel Edit 08</h3></div>
+</a>
+</div>
+
+<div class="reel-card">
+<a href="https://www.instagram.com/reel/DKENDWHTt7c/" target="_blank">
+<img class="reel-thumbnail" src="https://picsum.photos/400/600?random=9">
+<div class="reel-content"><h3>Reel Edit 09</h3></div>
+</a>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="contact">
+
+<h2 class="section-title">CONTACT</h2>
+
+<p>📞 9497479211</p>
+
+<p>
+✉️
+<a href="mailto:sreehariajikumar77@gmail.com">
+sreehariajikumar77@gmail.com
+</a>
+</p>
+
+<p>
+📷
+<a href="https://instagram.com/sree.kari" target="_blank">
+@sree.kari
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+SREEHARI P A • CINEMATIC EDITOR
+</footer>
+
+</div>
+
+</body>
+</html>
+```
